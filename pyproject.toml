@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flipkart-playwright-python"
+version = "0.1.0"
+description = "Modular Flipkart UI and API automation with PyTest and Playwright."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest>=8.3,<10",
+    "playwright>=1.49,<2",
+    "pytest-playwright>=0.6,<1",
+    "requests>=2.32.3,<3",
+    "allure-pytest>=2.13.5,<3",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["framework", "framework.*"]
+namespaces = false
+
+[tool.pytest.ini_options]
+minversion = "8.3"
+testpaths = ["tests"]
+addopts = "-ra --strict-config --strict-markers"

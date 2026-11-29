@@ -221,3 +221,48 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Automation reports and artifacts (may contain personal information)
+allure-results/
+allure-report/
+reports/
+artifacts/
+test-results/
+playwright-report/
+blob-report/
+screenshots/
+videos/
+traces/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.webm
+*.mp4
+*trace*.zip
+
+# Browser profiles and authentication state
+.auth/
+auth_state/
+storage_state/
+storage-state/
+browser-profile/
+user-data-dir/
+*storage*state*.json
+*auth*state*.json
+*cookies*.json
+
+# Secrets and local environment variants
+.env.*
+!.env.example
+secrets/
+.secrets/
+secrets.*
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Additional tool caches
+.benchmarks/
